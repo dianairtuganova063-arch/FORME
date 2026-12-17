@@ -10,13 +10,14 @@ import { loginAsCustomer } from '@/features/auth/authService';
 import { loadDb, saveDb } from '@/data/storage/loadDb';
 import { DB_KEY } from '@/data/storage/localStorageAdapter';
 import type { DbState } from '@/data/db';
+import { must, parseStored } from './helpers';
 
 /** Клиентский заказ покупателя с товаром, оплаченный и доставленный. */
 function deliveredOrderDb(): { db: DbState; productId: string; orderId: string } {
   const seed = buildSeedDb();
-  const customer = seed.users.find((u) => u.role === 'customer')!;
-  const order = seed.orders.find((o) => o.userId === customer.id)!;
-  const productId = order.items[0]!.productId;
+  const customer = must(seed.users.find((u) => u.role === 'customer'));
+  const order = must(seed.orders.find((o) => o.userId === customer.id));
+  const productId = must(order.items[0]).productId;
   return {
     db: { ...seed, session: { userId: customer.id }, orders: seed.orders.map((o) => (o.id === order.id ? { ...o, status: 'paid' } : o)) },
     productId,
@@ -41,7 +42,7 @@ describe('схема v4', () => {
     expect(result.state.schemaVersion).toBe(4);
     expect(result.state.news.length).toBeGreaterThan(0);
     expect(result.state.mailbox).toEqual([]);
-    expect(JSON.parse(localStorage.getItem(DB_KEY)!).schemaVersion).toBe(4);
+    expect(parseStored(localStorage.getItem(DB_KEY)).schemaVersion).toBe(4);
   });
 
   it('сохранённые данные сохраняются через saveDb', () => {
@@ -57,10 +58,10 @@ describe('письма о заказе', () => {
     if (!order) throw new Error('нет неоплаченного заказа покупателя');
     const result = confirmDemoPayment(seed, order.id);
     if (!result.ok) throw new Error(result.error.message);
-    const mails = mailForUser(result.value, order.userId!);
+    const mails = mailForUser(result.value, must(order.userId));
     expect(mails.length).toBe(1);
-    expect(mails[0]!.orderId).toBe(order.id);
-    expect(mails[0]!.read).toBe(false);
+    expect(must(mails[0]).orderId).toBe(order.id);
+    expect(must(mails[0]).read).toBe(false);
   });
 
   it('смена статуса на «Отправлен» создаёт письмо; гостевой заказ письма не получает', () => {
@@ -86,8 +87,8 @@ describe('письма о заказе', () => {
     if (!order) throw new Error('нет заказа');
     const paid = confirmDemoPayment(seed, order.id);
     if (!paid.ok) throw new Error('оплата');
-    const read = markAllMailRead(paid.value, order.userId!);
-    expect(unreadCount(read, order.userId!)).toBe(0);
+    const read = markAllMailRead(paid.value, must(order.userId));
+    expect(unreadCount(read, must(order.userId))).toBe(0);
   });
 });
 
@@ -97,7 +98,7 @@ describe('отзыв только после получения товара', (
     const customer = loginAsCustomer(seed);
     // Товар, которого нет ни в одном заказе покупателя.
     const bought = new Set(seed.orders.filter((o) => o.userId === customer.session?.userId).flatMap((o) => o.items.map((i) => i.productId)));
-    const productId = seed.products.find((p) => !bought.has(p.id))!.id;
+    const productId = must(seed.products.find((p) => !bought.has(p.id))).id;
     const result = addReview(customer, productId, { rating: 5, text: 'Отличный товар, очень доволен покупкой', authorName: 'Иван' });
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.error.code).toBe('not_purchased');
@@ -108,12 +109,12 @@ describe('отзыв только после получения товара', (
     const dbDelivered = { ...db, orders: db.orders.map((o) => (o.items.some((i) => i.productId === productId) && o.userId === 'user-customer' ? { ...o, status: 'delivered' as const } : o)) };
     const result = addReview(dbDelivered, productId, { rating: 4, text: 'Пользуюсь уже месяц, всё как описано', authorName: 'Иван' });
     expect(result.ok).toBe(true);
-    if (result.ok) expect(result.value.reviews[0]!.demo).toBe(false);
+    if (result.ok) expect(must(result.value.reviews[0]).demo).toBe(false);
   });
 
   it('гость не может оставить отзыв', () => {
     const seed = buildSeedDb();
-    const result = addReview(seed, seed.products[0]!.id, { rating: 5, text: 'Отличный товар, очень доволен покупкой', authorName: 'Гость' });
+    const result = addReview(seed, must(seed.products[0]).id, { rating: 5, text: 'Отличный товар, очень доволен покупкой', authorName: 'Гость' });
     expect(result.ok).toBe(false);
   });
 });
@@ -122,15 +123,15 @@ describe('недавно просмотренные', () => {
   it('новые в начале, без дублей, не больше восьми', () => {
     let db = buildSeedDb();
     for (const p of db.products.slice(0, 10)) db = rememberViewed(db, p.id);
-    db = rememberViewed(db, db.products[3]!.id);
+    db = rememberViewed(db, must(db.products[3]).id);
     expect(db.recentlyViewed.length).toBe(8);
-    expect(db.recentlyViewed[0]).toBe(db.products[3]!.id);
+    expect(db.recentlyViewed[0]).toBe(must(db.products[3]).id);
     expect(new Set(db.recentlyViewed).size).toBe(db.recentlyViewed.length);
   });
 
   it('recentProducts пропускает неактивные товары', () => {
     let db = buildSeedDb();
-    db = rememberViewed(db, db.products[0]!.id);
+    db = rememberViewed(db, must(db.products[0]).id);
     db = { ...db, products: db.products.map((p, i) => (i === 0 ? { ...p, isActive: false } : p)) };
     expect(recentProducts(db)).toEqual([]);
   });
@@ -145,13 +146,13 @@ describe('сравнение', () => {
       db = r.value;
     }
     expect(db.compare.length).toBe(COMPARE_LIMIT);
-    const fifth = toggleCompare(db, db.products[COMPARE_LIMIT]!.id);
+    const fifth = toggleCompare(db, must(db.products[COMPARE_LIMIT]).id);
     expect(fifth.ok).toBe(false);
   });
 
   it('повторный вызов убирает товар из сравнения', () => {
     const db = buildSeedDb();
-    const id = db.products[0]!.id;
+    const id = must(db.products[0]).id;
     const added = toggleCompare(db, id);
     if (!added.ok) throw new Error('add');
     const removed = toggleCompare(added.value, id);

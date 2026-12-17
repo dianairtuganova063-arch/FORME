@@ -7,6 +7,7 @@ import { placeOrder } from '@/features/checkout/checkoutService';
 import { calculateDeliveryCost } from '@/entities/order/factory';
 import { FREE_DELIVERY_THRESHOLD, COURIER_DELIVERY_COST } from '@/entities/order/model';
 import { generateOrderNumber } from '@/shared/lib/ids';
+import { must } from './helpers';
 
 const VALID_FORM = {
   name: 'Иван Петров',
@@ -57,26 +58,26 @@ describe('корзина', () => {
 
   it('пересчитывает сумму по актуальной цене из каталога', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 2)!;
-    const withItem = addToCart(db, product.id, product.variants[0]!.id, 2);
+    const product = must(db.products.find((p) => p.stock >= 2));
+    const withItem = addToCart(db, product.id, must(product.variants[0]).id, 2);
     if (!withItem.ok) throw new Error('не добавилось');
     expect(cartSubtotal(withItem.value)).toBe(product.price * 2);
   });
 
   it('ограничивает количество остатком при изменении', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const added = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const added = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!added.ok) throw new Error('не добавилось');
-    const over = setCartQuantity(added.value, product.id, product.variants[0]!.id, product.stock + 5);
+    const over = setCartQuantity(added.value, product.id, must(product.variants[0]).id, product.stock + 5);
     expect(over.ok).toBe(false);
     expect(maxQuantityFor(product)).toBeLessThanOrEqual(99);
   });
 
   it('помечает строку, если товар сняли с продажи', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const added = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const added = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!added.ok) throw new Error('не добавилось');
     const hidden: DbState = {
       ...added.value,
@@ -97,8 +98,8 @@ describe('доставка и итог', () => {
 describe('оформление заказа', () => {
   it('отказывает без прохождения CAPTCHA', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const cart = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const cart = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!cart.ok) throw new Error('не добавилось');
     const result = placeOrder(cart.value, { ...VALID_FORM, captchaPassed: false });
     expect(result.ok).toBe(false);
@@ -112,8 +113,8 @@ describe('оформление заказа', () => {
 
   it('создаёт заказ, уменьшает остаток и очищает корзину; исходное состояние не меняется', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 2)!;
-    const cart = addToCart(db, product.id, product.variants[0]!.id, 2);
+    const product = must(db.products.find((p) => p.stock >= 2));
+    const cart = addToCart(db, product.id, must(product.variants[0]).id, 2);
     if (!cart.ok) throw new Error('не добавилось');
     const before = JSON.stringify(cart.value);
 
@@ -132,8 +133,8 @@ describe('оформление заказа', () => {
 
   it('не позволяет заказать больше остатка и не меняет данные при ошибке', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const cart = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const cart = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!cart.ok) throw new Error('не добавилось');
     // Имитация: остаток уменьшился после добавления в корзину (другая вкладка).
     const reduced: DbState = {
@@ -147,8 +148,8 @@ describe('оформление заказа', () => {
 
   it('возвращает ошибки полей формы', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const cart = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const cart = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!cart.ok) throw new Error('не добавилось');
     const result = placeOrder(cart.value, { ...VALID_FORM, name: 'И', email: 'not-email' });
     expect(result.ok).toBe(false);

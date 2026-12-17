@@ -34,7 +34,7 @@ export function AdminLayout() {
               className="min-h-11"
               onClick={() => {
                 updateDb(logout);
-                navigate('/admin/login');
+                void navigate('/admin/login');
               }}
             >
               Выйти

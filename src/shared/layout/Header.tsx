@@ -6,6 +6,7 @@ import { currentUser } from '@/features/auth/authService';
 import { cartCount } from '@/features/cart/selectors';
 import { unreadCount } from '@/features/mail/mailService';
 import { Logo } from './Logo';
+import { formText } from '@/shared/lib/formData';
 
 const NAV = [
   { to: '/catalog', label: 'Каталог' },
@@ -42,8 +43,8 @@ export function Header() {
 
   const onSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const q = String(new FormData(event.currentTarget).get('q') ?? '').trim();
-    navigate(q ? `/catalog?q=${encodeURIComponent(q)}` : '/catalog');
+    const q = formText(new FormData(event.currentTarget), 'q').trim();
+    void navigate(q ? `/catalog?q=${encodeURIComponent(q)}` : '/catalog');
   };
 
   return (

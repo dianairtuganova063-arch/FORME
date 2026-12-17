@@ -4,6 +4,7 @@ import { commitDb } from '@/app/store';
 import { registerCustomer, type AuthError } from '@/features/auth/authService';
 import { TextTitleCaptchaGate } from '@/features/captcha/CaptchaGate';
 import { Button, Notice, PageTitle, TextField } from '@/shared/ui/primitives';
+import { formText } from '@/shared/lib/formData';
 
 export function RegisterPage() {
   const navigate = useNavigate();
@@ -19,9 +20,9 @@ export function RegisterPage() {
     const form = new FormData(event.currentTarget);
     const result = commitDb((d) =>
       registerCustomer(d, {
-        name: String(form.get('name') ?? ''),
-        email: String(form.get('email') ?? ''),
-        phone: String(form.get('phone') ?? ''),
+        name: formText(form, 'name'),
+        email: formText(form, 'email'),
+        phone: formText(form, 'phone'),
       }),
     );
     setSubmitting(false);
@@ -32,7 +33,7 @@ export function RegisterPage() {
     setError(null);
     setCaptchaOk(false);
     setCaptchaReset((n) => n + 1);
-    navigate('/profile');
+    void navigate('/profile');
   };
 
   const fields = error?.code === 'validation' ? (error.fields ?? {}) : {};

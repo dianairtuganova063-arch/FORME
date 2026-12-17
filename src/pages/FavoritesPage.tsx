@@ -1,6 +1,6 @@
 import { Link } from 'react-router';
 import { useStore } from '@/app/store';
-import { ProductCard } from '@/entities/product/ProductCard';
+import { ProductCard } from '@/shared/ui/ProductCard';
 import { FavoriteButton } from '@/features/favorites/FavoriteButton';
 import { PageTitle, EmptyState, ButtonLink } from '@/shared/ui/primitives';
 

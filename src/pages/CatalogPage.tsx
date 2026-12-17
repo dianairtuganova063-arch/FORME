@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { useStore } from '@/app/store';
-import { ProductCard } from '@/entities/product/ProductCard';
+import { ProductCard } from '@/shared/ui/ProductCard';
 import {
   SORT_LABELS,
   activeFilterCount,

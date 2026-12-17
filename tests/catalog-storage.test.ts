@@ -12,6 +12,7 @@ import { formatPrice } from '@/shared/lib/money';
 /** Сессия администратора для тестов без знания пароля: проверяет только роль, а не пароль. */
 const asAdmin = (db: ReturnType<typeof buildSeedDb>) => ({ ...db, session: { userId: 'user-admin' } });
 import { upsertProduct, deleteCategory } from '@/features/admin/adminService';
+import { must } from './helpers';
 
 /** Пароль из окружения: в репозитории не хранится. Без него тесты входа администратора пропускаются. */
 
@@ -58,7 +59,7 @@ describe('хранилище', () => {
 
   it('обычный запуск не перезаписывает изменения пользователя', () => {
     const first = loadDb();
-    const changed = { ...first.state, cart: [{ productId: first.state.products[0]!.id, variantId: first.state.products[0]!.variants[0]!.id, quantity: 2 }] };
+    const changed = { ...first.state, cart: [{ productId: must(first.state.products[0]).id, variantId: must(must(first.state.products[0]).variants[0]).id, quantity: 2 }] };
     saveDb(changed);
     const second = loadDb();
     expect(second.status.kind).toBe('loaded');
@@ -122,12 +123,12 @@ describe('статусы заказов', () => {
     const order = db.orders.find((o) => o.status === 'new' || o.status === 'awaiting_payment');
     if (!order) throw new Error('нет подходящего заказа');
     const admin = { ok: true as const, value: asAdmin(db) };
-    const item = order.items[0]!;
-    const before = admin.value.products.find((p) => p.id === item.productId)!.stock;
+    const item = must(order.items[0]);
+    const before = must(admin.value.products.find((p) => p.id === item.productId)).stock;
     const cancelled = changeOrderStatus(admin.value, order.id, 'cancelled');
     expect(cancelled.ok).toBe(true);
     if (cancelled.ok) {
-      const after = cancelled.value.products.find((p) => p.id === item.productId)!.stock;
+      const after = must(cancelled.value.products.find((p) => p.id === item.productId)).stock;
       expect(after).toBe(before + order.items.filter((i) => i.productId === item.productId).reduce((a, i) => a + i.quantity, 0));
     }
   });
@@ -170,7 +171,7 @@ describe('поиск и фильтры', () => {
 
   it('сортировка по цене', () => {
     const asc = sortProducts(db.products, 'price_asc');
-    for (let i = 1; i < asc.length; i += 1) expect(asc[i]!.price).toBeGreaterThanOrEqual(asc[i - 1]!.price);
+    for (let i = 1; i < asc.length; i += 1) expect(must(asc[i]).price).toBeGreaterThanOrEqual(must(asc[i - 1]).price);
   });
 
   it('параметры адреса сохраняют фильтры', () => {

@@ -4,6 +4,7 @@ import { commitDb, useStore } from '@/app/store';
 import { currentUser, loginAsAdmin } from '@/features/auth/authService';
 import { TextTitleCaptchaGate } from '@/features/captcha/CaptchaGate';
 import { Button, Notice, PageTitle, TextField } from '@/shared/ui/primitives';
+import { formText } from '@/shared/lib/formData';
 
 /**
  * Вход администратора: отдельная парольная форма без кнопки быстрого входа.
@@ -27,7 +28,7 @@ export function AdminLoginPage() {
       return;
     }
     const form = new FormData(event.currentTarget);
-    const password = String(form.get('password') ?? '');
+    const password = formText(form, 'password');
     const result = commitDb((d) => loginAsAdmin(d, password));
     if (!result.ok) {
       setAttempts((n) => n + 1);
@@ -38,7 +39,7 @@ export function AdminLoginPage() {
       return;
     }
     setError(null);
-    navigate('/admin');
+    void navigate('/admin');
   };
 
   return (

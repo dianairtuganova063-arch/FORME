@@ -9,6 +9,7 @@ import { calculateDeliveryCost } from '@/entities/order/factory';
 import { DELIVERY_LABELS, PICKUP_ADDRESS, type DeliveryMethod } from '@/entities/order/model';
 import { formatPrice } from '@/shared/lib/money';
 import { Button, ButtonLink, EmptyState, Notice, PageTitle, SelectField, TextArea, TextField } from '@/shared/ui/primitives';
+import { formText } from '@/shared/lib/formData';
 
 export function CheckoutPage() {
   const { db } = useStore();
@@ -44,12 +45,12 @@ export function CheckoutPage() {
 
     const form = new FormData(event.currentTarget);
     const input = {
-      name: String(form.get('name') ?? ''),
-      phone: String(form.get('phone') ?? ''),
-      email: String(form.get('email') ?? ''),
-      deliveryMethod: String(form.get('deliveryMethod') ?? 'courier'),
-      address: String(form.get('address') ?? ''),
-      comment: String(form.get('comment') ?? ''),
+      name: formText(form, 'name'),
+      phone: formText(form, 'phone'),
+      email: formText(form, 'email'),
+      deliveryMethod: formText(form, 'deliveryMethod', 'courier'),
+      address: formText(form, 'address'),
+      comment: formText(form, 'comment'),
       captchaPassed: captchaOk,
     };
 
@@ -66,7 +67,7 @@ export function CheckoutPage() {
     setFieldErrors({});
     setCaptchaOk(false);
     setCaptchaReset((n) => n + 1);
-    navigate(`/profile/orders/${result.value.order.id}?new=1`);
+    void navigate(`/profile/orders/${result.value.order.id}?new=1`);
   };
 
   const sub = (key: string) => fieldErrors[key];

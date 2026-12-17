@@ -12,6 +12,7 @@ import { commitDb } from '@/app/store';
 import { addToCart } from '@/features/cart/cartService';
 import { buildSeedDb } from '@/data/seed/buildSeedDb';
 import type { ReactNode } from 'react';
+import { must } from './helpers';
 
 function wrap(ui: ReactNode, path = '/') {
   return (
@@ -79,8 +80,8 @@ describe('smoke: CAPTCHA в форме', () => {
 describe('smoke: корзина с товаром', () => {
   it('отображает строку корзины с ценой из каталога', () => {
     const db = buildSeedDb();
-    const product = db.products.find((p) => p.stock >= 1)!;
-    const withItem = addToCart(db, product.id, product.variants[0]!.id, 1);
+    const product = must(db.products.find((p) => p.stock >= 1));
+    const withItem = addToCart(db, product.id, must(product.variants[0]).id, 1);
     if (!withItem.ok) throw new Error('не добавилось');
     commitDb(() => withItem);
     render(wrap(<CartPage />, '/cart'));

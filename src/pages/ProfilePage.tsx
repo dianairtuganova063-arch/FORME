@@ -34,7 +34,7 @@ export function ProfilePage() {
           variant="secondary"
           onClick={() => {
             updateDb(logout);
-            navigate('/');
+            void navigate('/');
           }}
         >
           Выйти

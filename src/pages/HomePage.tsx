@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { ArrowUpRight } from 'lucide-react';
 import { useStore } from '@/app/store';
-import { ProductCard } from '@/entities/product/ProductCard';
+import { ProductCard } from '@/shared/ui/ProductCard';
 import { assetUrl } from '@/shared/lib/assets';
 import { ButtonLink } from '@/shared/ui/primitives';
 import { FavoriteButton } from '@/features/favorites/FavoriteButton';

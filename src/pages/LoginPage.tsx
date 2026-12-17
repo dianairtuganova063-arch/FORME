@@ -20,7 +20,7 @@ export function LoginPage() {
 
   const onCustomer = () => {
     updateDb(loginAsCustomer);
-    navigate('/profile');
+    void navigate('/profile');
   };
 
   return (

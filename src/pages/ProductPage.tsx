@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router';
 import { Minus, Plus, ShoppingBag, Truck } from 'lucide-react';
 import { useStore, commitDb, updateDb } from '@/app/store';
 import { addToCart, maxQuantityFor } from '@/features/cart/cartService';
-import { ProductCard } from '@/entities/product/ProductCard';
+import { ProductCard } from '@/shared/ui/ProductCard';
 import { ProductImage } from '@/shared/ui/ProductImage';
 import { Button, EmptyState, Notice } from '@/shared/ui/primitives';
 import { ProductReviews } from '@/features/reviews/Reviews';
