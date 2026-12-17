@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.log
+.env*
+
+# Журналы запуска и служебные файлы
+scripts/vhod-log.txt
+scripts/server-log.txt
+scripts/*.log
+scripts/.tmp-*
+.taste-skill/
+
+test-results/
+playwright-report/
+
+release/
+.secrets/
+FORME-офлайн/
+dist-offline-tmp/
+*.zip

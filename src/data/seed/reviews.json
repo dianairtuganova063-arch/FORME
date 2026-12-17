@@ -1,0 +1,1282 @@
+{
+  "northline-pulse-runner": [
+    {
+      "id": "rev-northline-pulse-runner-1",
+      "productId": "prod-northline-pulse-runner",
+      "authorName": "Анна К.",
+      "rating": 3,
+      "text": "Бегаю по асфальту три раза в неделю. Через месяц подошва немного стала жёстче, но ноги устают меньше, чем в прошлых кроссовках. Размер взяла свой, без сюрпризов.",
+      "createdAt": "2026-01-05T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-pulse-runner-2",
+      "productId": "prod-northline-pulse-runner",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Пятка сидит хорошо, на быстрых отрезках не скользит. Для темпового бега и интервалов самое то. Единственное, шнурки стоило бы сделать подлиннее.",
+      "createdAt": "2026-02-06T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-trail-grip": [
+    {
+      "id": "rev-northline-trail-grip-1",
+      "productId": "prod-northline-trail-grip",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Ходила по лесу после дождя, подошва цепляется за грязь и мокрые корни уверенно. В городе тоже удобно, только быстро темнеет верх.",
+      "createdAt": "2026-02-06T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-trail-grip-2",
+      "productId": "prod-northline-trail-grip",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Первые пару выходов было непривычно жёстко, зато теперь нога в них как в родных. Тропы средней сложности проходят легко.",
+      "createdAt": "2026-03-07T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-court-low": [
+    {
+      "id": "rev-ridgeway-court-low-1",
+      "productId": "prod-ridgeway-court-low",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Ношу на работу и в зал. Выглядят аккуратно, в носке чуть узковато, пришлось взять полразмера больше. Плоская подошва для силовых в самый раз.",
+      "createdAt": "2026-03-07T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-court-low-2",
+      "productId": "prod-ridgeway-court-low",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Простые белые кроссовки, которые не требуют ухода. Протёрла влажной салфеткой, и всё нормально. Лучше всего подходят к спортивным брюкам.",
+      "createdAt": "2026-04-08T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-street-canvas": [
+    {
+      "id": "rev-ridgeway-street-canvas-1",
+      "productId": "prod-ridgeway-street-canvas",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Текстиль дышит, в жару ноге комфортно. По городу хожу целый день, усталости почти нет. Цвет после первой стирки не изменился.",
+      "createdAt": "2026-04-08T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-street-canvas-2",
+      "productId": "prod-ridgeway-street-canvas",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Лёгкие, мягкие, без лишнего веса. Подошва скользковата на мокрой плитке, поэтому осторожнее в дождь. В остальном доволен покупкой.",
+      "createdAt": "2026-05-09T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-sprint-3": [
+    {
+      "id": "rev-tempo-sprint-3-1",
+      "productId": "prod-tempo-sprint-3",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Для забегов и интервалов берёт хорошо: носок пружинит, вес почти не чувствуется. На длинной дистанции стопа немного устаёт, но это ожидаемо для гоночной модели.",
+      "createdAt": "2026-05-09T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-sprint-3-2",
+      "productId": "prod-tempo-sprint-3",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Купила под первый полумарафон. Колодка узкая, поэтому выбирайте размер внимательно. На дорожке работают отлично, темп держится без усилий.",
+      "createdAt": "2026-06-10T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-lift-mid": [
+    {
+      "id": "rev-stride-lift-mid-1",
+      "productId": "prod-stride-lift-mid",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Беру для приседаний и становой. Пятка жёсткая и не проседает под весом, стабильность на высоком. Для кардио были бы неудобны, но я их и не для этого купил.",
+      "createdAt": "2026-06-10T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-lift-mid-2",
+      "productId": "prod-stride-lift-mid",
+      "authorName": "Мария Л.",
+      "rating": 3,
+      "text": "Ожидал мягкости, а это почти как ботинок. Для силовых ноги стоят ровно, но на беговой дорожке не советую. Шнуровка держит фиксацию хорошо.",
+      "createdAt": "2026-01-11T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-hike-mid": [
+    {
+      "id": "rev-kestrel-hike-mid-1",
+      "productId": "prod-kestrel-hike-mid",
+      "authorName": "Ирина П.",
+      "rating": 3,
+      "text": "Взяла на однодневный поход с рюкзаком. Лодыжку поддерживают, по мокрой траве не скользят. Разнашивались примерно за два выхода.",
+      "createdAt": "2026-01-11T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-hike-mid-2",
+      "productId": "prod-kestrel-hike-mid",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Водоотталкивание работает: после лужи вода внутрь не попала. Ботинки тяжеловатые, зато на каменистом подъёме ощущаются надёжно.",
+      "createdAt": "2026-02-12T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-recovery-slide": [
+    {
+      "id": "rev-aura-recovery-slide-1",
+      "productId": "prod-aura-recovery-slide",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Ставлю ноги на них после тренировки. Мягкие, тёплые, не натирают. Пользуюсь каждый день дома и в душе.",
+      "createdAt": "2026-02-12T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-recovery-slide-2",
+      "productId": "prod-aura-recovery-slide",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Удобные сланцы, но подошва довольно тонкая для долгой ходьбы по улице. Для дома и бассейна подходят идеально.",
+      "createdAt": "2026-03-13T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-cross-trainer": [
+    {
+      "id": "rev-pinecrest-cross-trainer-1",
+      "productId": "prod-pinecrest-cross-trainer",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Для кроссфита нормальные: стабильны на боковых движениях, при прыжках не подворачиваются. Бегать в них длинные дистанции не стоит.",
+      "createdAt": "2026-03-13T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-cross-trainer-2",
+      "productId": "prod-pinecrest-cross-trainer",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Универсальные: и в зал, и на короткие пробежки. Вентиляция хорошая, к концу тренировки ноги не потеют так, как в старых кроссовках.",
+      "createdAt": "2026-04-14T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-barefoot-flat": [
+    {
+      "id": "rev-forma-barefoot-flat-1",
+      "productId": "prod-forma-barefoot-flat",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Непривычно первые дни, икры отзывались. Потом привыкла, и стопа стала чувствовать опору лучше. Носок широкий, пальцам просторно.",
+      "createdAt": "2026-04-14T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-barefoot-flat-2",
+      "productId": "prod-forma-barefoot-flat",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Минималистичная модель для зала и йоги. Подошва тонкая, поэтому на холодном полу ощущаю каждую плитку. Качество пошива хорошее.",
+      "createdAt": "2026-05-15T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-dry-tee": [
+    {
+      "id": "rev-northline-dry-tee-1",
+      "productId": "prod-northline-dry-tee",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Футболка быстро сохнет после интенсивной тренировки и не липнет к спине. Швы плоские, не натирают даже под рюкзаком.",
+      "createdAt": "2026-05-15T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-dry-tee-2",
+      "productId": "prod-northline-dry-tee",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Беру второй экземпляр. Цвет держится после десятка стирок, форма не поплыла. Размер соответствует таблице.",
+      "createdAt": "2026-06-16T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-long-run-top": [
+    {
+      "id": "rev-northline-long-run-top-1",
+      "productId": "prod-northline-long-run-top",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Для прохладной пробежки в самый раз: грудь не мёрзнет, спина не перегревается. Манжеты плотные, рукава не съезжают.",
+      "createdAt": "2026-06-16T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-long-run-top-2",
+      "productId": "prod-northline-long-run-top",
+      "authorName": "Елена Т.",
+      "rating": 3,
+      "text": "Тонковато для зимних тренировок, зато отлично работает в межсезонье. Длина достаточная, поясницу прикрывает.",
+      "createdAt": "2026-01-17T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-compression-tights": [
+    {
+      "id": "rev-tempo-compression-tights-1",
+      "productId": "prod-tempo-compression-tights",
+      "authorName": "Мария Л.",
+      "rating": 3,
+      "text": "Мышцы после длинной пробежки отходят быстрее. Облегают плотно, но не давят. Стирать лучше на деликатном режиме, иначе садится эластичность.",
+      "createdAt": "2026-01-17T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-compression-tights-2",
+      "productId": "prod-tempo-compression-tights",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Для силовых и бега подходят одинаково хорошо. Пояс не сползает, карман для ключей удобный. Размер беру на один меньше обычного.",
+      "createdAt": "2026-02-18T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-track-jacket": [
+    {
+      "id": "rev-ridgeway-track-jacket-1",
+      "productId": "prod-ridgeway-track-jacket",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Куртка лёгкая, в ветер держит. Молния ходит ровно, карманы на молнии. Для утренних прогулок и разминки очень удобна.",
+      "createdAt": "2026-02-18T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-track-jacket-2",
+      "productId": "prod-ridgeway-track-jacket",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Хорошая вещь на весну. Капюшона нет, и это плюс для меня: не мешает. Ткань тянется немного, но в движении это незаметно.",
+      "createdAt": "2026-03-19T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-lounge-set": [
+    {
+      "id": "rev-forma-lounge-set-1",
+      "productId": "prod-forma-lounge-set",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Худи и брюки мягкие, вещи приятные на ощупь. Дома в них тепло и не жарко. Резинка на поясе не врезается.",
+      "createdAt": "2026-03-19T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-lounge-set-2",
+      "productId": "prod-forma-lounge-set",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Покупала в подарок, сестре понравилось. Ткань не катышится после стирок. Размер сидит свободно, как и обещано.",
+      "createdAt": "2026-04-20T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-shorts-5": [
+    {
+      "id": "rev-pinecrest-shorts-5-1",
+      "productId": "prod-pinecrest-shorts-5",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Длина 5 дюймов как раз: для бега не мешают. Внутренний слой поддерживает, не болтается. Карман на молнии вмещает ключи и карту.",
+      "createdAt": "2026-04-20T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-shorts-5-2",
+      "productId": "prod-pinecrest-shorts-5",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Лёгкие и быстро сохнут. Швы в паху не натирают на длинных дистанциях. Цвет слегка отличается от фото, но мне нравится.",
+      "createdAt": "2026-05-21T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-windproof-shell": [
+    {
+      "id": "rev-kestrel-windproof-shell-1",
+      "productId": "prod-kestrel-windproof-shell",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Ветер в горах пробивает, эта куртка держит хорошо. Лёгкая, складывается в карман. Для прогулок по гребню брала, осталась довольна.",
+      "createdAt": "2026-05-21T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-windproof-shell-2",
+      "productId": "prod-kestrel-windproof-shell",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Тонкая, но защищает от ветра лучше, чем ожидал. Капюшон без регулировки, поэтому в сильный ветер немного сползает.",
+      "createdAt": "2026-06-22T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-crop-top": [
+    {
+      "id": "rev-aura-crop-top-1",
+      "productId": "prod-aura-crop-top",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Для йоги и тренировок удобно: не сдавливает и держит фигуру. Ткань мягкая, не просвечивает на свету.",
+      "createdAt": "2026-06-22T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-crop-top-2",
+      "productId": "prod-aura-crop-top",
+      "authorName": "Ольга С.",
+      "rating": 3,
+      "text": "Ожидала большей поддержки, для силовых не очень. Для растяжки и пилатеса всё нормально. Цвет приятный.",
+      "createdAt": "2026-01-23T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-hoodie": [
+    {
+      "id": "rev-stride-hoodie-1",
+      "productId": "prod-stride-hoodie",
+      "authorName": "Елена Т.",
+      "rating": 3,
+      "text": "Худи тёплое, но не душное. Капюшон большой, не мешает. Для домашних и лёгких тренировок подходит, на улице в мороз тонковато.",
+      "createdAt": "2026-01-23T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-hoodie-2",
+      "productId": "prod-stride-hoodie",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Хорошо тянется, рукава не короткие. Карман-кенгуру вместительный. После стирки ткань сохранила мягкость.",
+      "createdAt": "2026-02-24T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-thermal-base-layer": [
+    {
+      "id": "rev-tempo-thermal-base-layer-1",
+      "productId": "prod-tempo-thermal-base-layer",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Для лыж и холодной пробежки берут хорошо: тепло держит, влагу выводит. Плотно облегает, поэтому под верхнюю одежду идеально.",
+      "createdAt": "2026-02-24T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-thermal-base-layer-2",
+      "productId": "prod-tempo-thermal-base-layer",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Тонкое, но тёплое. В сильный мороз одного слоя мало, а для межсезонья отлично. Швы ровные, не натирают.",
+      "createdAt": "2026-03-05T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-run-belt": [
+    {
+      "id": "rev-tempo-run-belt-1",
+      "productId": "prod-tempo-run-belt",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Пояс держит телефон и гели, ничего не болтается при беге. Карманы на молнии, не выпадают. Удобная вещь на длинные дистанции.",
+      "createdAt": "2026-03-05T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-run-belt-2",
+      "productId": "prod-tempo-run-belt",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Ремень регулируется легко, на талии не давит. Беру его на каждую тренировку. Небольшой минус: карман для телефона чуть тесноват.",
+      "createdAt": "2026-04-06T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-reflective-vest": [
+    {
+      "id": "rev-aura-reflective-vest-1",
+      "productId": "prod-aura-reflective-vest",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Для вечерних пробежек удобно: светоотражение заметно из-за машин. Лёгкий, на ходу не мешает. Застёжка надёжная.",
+      "createdAt": "2026-04-06T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-reflective-vest-2",
+      "productId": "prod-aura-reflective-vest",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Хорошо видно в темноте, ткань дышащая. Размер подбирала по таблице, сел немного свободно, но это даже удобно.",
+      "createdAt": "2026-05-07T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-running-cap": [
+    {
+      "id": "rev-northline-running-cap-1",
+      "productId": "prod-northline-running-cap",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Козырёк защищает глаза от солнца, и пот не стекает на лицо. Лёгкая, не давит на голову. Для летних тренировок очень удобна.",
+      "createdAt": "2026-05-07T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-running-cap-2",
+      "productId": "prod-northline-running-cap",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Ткань быстро сохнет, форму держит. Регулировка на затылке работает, кепка не сползает на бегу.",
+      "createdAt": "2026-06-08T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-gel-holder": [
+    {
+      "id": "rev-tempo-gel-holder-1",
+      "productId": "prod-tempo-gel-holder",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Держатель закрепляется на руке без лишнего натяга. Гели помещаются легко, доставать удобно. Хороший помощник на марафоне.",
+      "createdAt": "2026-06-08T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-gel-holder-2",
+      "productId": "prod-tempo-gel-holder",
+      "authorName": "Анна К.",
+      "rating": 3,
+      "text": "Крепление немного ослабевает к концу тренировки, приходится подтягивать. Мелочь, но в остальном вещь полезная.",
+      "createdAt": "2026-01-09T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-smart-armband": [
+    {
+      "id": "rev-pinecrest-smart-armband-1",
+      "productId": "prod-pinecrest-smart-armband",
+      "authorName": "Ольга С.",
+      "rating": 3,
+      "text": "Телефон сидит плотно, экран читается на бегу. Чехол прозрачный для сенсора. Для пробежек по городу очень удобно.",
+      "createdAt": "2026-01-09T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-smart-armband-2",
+      "productId": "prod-pinecrest-smart-armband",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Ремешок мягкий, не натирает руку. Телефон не выпадает даже на быстрых отрезках. Материал приятный.",
+      "createdAt": "2026-02-10T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-headlamp-400": [
+    {
+      "id": "rev-kestrel-headlamp-400-1",
+      "productId": "prod-kestrel-headlamp-400",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Для вечерних пробежек и походов свет хороший, дорогу видно далеко. Заряд держит долго на среднем режиме. Лёгкий, на голове не чувствуется.",
+      "createdAt": "2026-02-10T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-headlamp-400-2",
+      "productId": "prod-kestrel-headlamp-400",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Яркий, режимы переключаются удобно. Ремешок можно подтянуть под шлем. Для кемпинга тоже подходит.",
+      "createdAt": "2026-03-11T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-running-socks-3": [
+    {
+      "id": "rev-stride-running-socks-3-1",
+      "productId": "prod-stride-running-socks-3",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Носки тонкие, но держатся на ноге. Пятка не сползает, пальцы не жмут. Три пары хватает на неделю тренировок.",
+      "createdAt": "2026-03-11T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-running-socks-3-2",
+      "productId": "prod-stride-running-socks-3",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Беговые носки с хорошей вентиляцией. Ноги не преют даже в жару. Стирка не портит резинку.",
+      "createdAt": "2026-04-12T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-hydration-vest-5": [
+    {
+      "id": "rev-ridgeway-hydration-vest-5-1",
+      "productId": "prod-ridgeway-hydration-vest-5",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Жилет на 5 литров: фляги на месте, не прыгают на бегу. Карманов много, всё расположено логично. Для длинных маршрутов незаменим.",
+      "createdAt": "2026-04-12T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-hydration-vest-5-2",
+      "productId": "prod-ridgeway-hydration-vest-5",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Посадка хорошая, спина дышит. Фляги мягкие, их удобно наливать и убирать. Немного тяжеловат при полной загрузке.",
+      "createdAt": "2026-05-13T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-dumbbell-pair-5": [
+    {
+      "id": "rev-stride-dumbbell-pair-5-1",
+      "productId": "prod-stride-dumbbell-pair-5",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Гантели удобно лежат в руке, покрытие не скользит. Для домашних упражнений как раз. Занимают мало места.",
+      "createdAt": "2026-05-13T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-dumbbell-pair-5-2",
+      "productId": "prod-stride-dumbbell-pair-5",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Вес точный, сверено на весах. Покрытие не царапает пол. Для тренировок на руки и плечи подходит идеально.",
+      "createdAt": "2026-06-14T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-kettlebell-12": [
+    {
+      "id": "rev-stride-kettlebell-12-1",
+      "productId": "prod-stride-kettlebell-12",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Гиря удобная, ручка ровная. Для махов и приседаний в самый раз. Покрытие не стирается от пота.",
+      "createdAt": "2026-06-14T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-kettlebell-12-2",
+      "productId": "prod-stride-kettlebell-12",
+      "authorName": "Ирина П.",
+      "rating": 3,
+      "text": "Тяжеловата для новичка, но вес честный. Ручка широковата для маленьких ладоней. Качество литья хорошее.",
+      "createdAt": "2026-01-15T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-yoga-mat-pro": [
+    {
+      "id": "rev-forma-yoga-mat-pro-1",
+      "productId": "prod-forma-yoga-mat-pro",
+      "authorName": "Анна К.",
+      "rating": 3,
+      "text": "Коврик плотный, на нём устойчиво стоять в балансовых асанах. Немного тяжеловат для переноски, зато не скользит.",
+      "createdAt": "2026-01-15T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-yoga-mat-pro-2",
+      "productId": "prod-forma-yoga-mat-pro",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Пользуюсь каждый день для растяжки. Поверхность не даёт соскальзывать даже с потом. Толщина комфортная для колен.",
+      "createdAt": "2026-02-16T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-yoga-block": [
+    {
+      "id": "rev-forma-yoga-block-1",
+      "productId": "prod-forma-yoga-block",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Пробковый блок лёгкий и прочный. Подкладываю под руки в асанах, удобно. Не разбух после нескольких занятий.",
+      "createdAt": "2026-02-16T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-yoga-block-2",
+      "productId": "prod-forma-yoga-block",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Ровный и приятный на ощупь. Для начинающих помогает правильно выстроить позу. Размер компактный.",
+      "createdAt": "2026-03-17T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-resistance-bands": [
+    {
+      "id": "rev-aura-resistance-bands-1",
+      "productId": "prod-aura-resistance-bands",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Набор эспандеров разной жёсткости, подходит для домашних тренировок. Ручки удобные, резина не рвётся. Хорошо для разминки.",
+      "createdAt": "2026-03-17T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-resistance-bands-2",
+      "productId": "prod-aura-resistance-bands",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Использую для растяжки и активации. Резина эластичная, не скрипит. Пакет для хранения удобный.",
+      "createdAt": "2026-04-18T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-speed-rope": [
+    {
+      "id": "rev-pinecrest-speed-rope-1",
+      "productId": "prod-pinecrest-speed-rope",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Скакалка лёгкая, вращается плавно. Регулировка длины понятная. Для кардио и разминки отлично.",
+      "createdAt": "2026-04-18T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-speed-rope-2",
+      "productId": "prod-pinecrest-speed-rope",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Подшипники крутятся без заеданий. Тросик тонкий, поэтому в прыжках хорошо чувствуется ритм.",
+      "createdAt": "2026-05-19T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-lifting-belt": [
+    {
+      "id": "rev-tempo-lifting-belt-1",
+      "productId": "prod-tempo-lifting-belt",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Пояс жёсткий, держит спину при приседаниях. Застёжка надёжная. Для тяжёлых подходов ощущаю поддержку.",
+      "createdAt": "2026-05-19T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-lifting-belt-2",
+      "productId": "prod-tempo-lifting-belt",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Размер подбирала по таблице, сел точно. Кожа мягкая, натирания не было. Подойдёт и новичку, если аккуратно.",
+      "createdAt": "2026-06-20T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-lifting-straps": [
+    {
+      "id": "rev-stride-lifting-straps-1",
+      "productId": "prod-stride-lifting-straps",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Лямки прочные, держат большой вес на тяге. Не проскальзывают на грифе. Для становой без них теперь не обхожусь.",
+      "createdAt": "2026-06-20T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-lifting-straps-2",
+      "productId": "prod-stride-lifting-straps",
+      "authorName": "Мария Л.",
+      "rating": 3,
+      "text": "Для тренировок с тяжёлым весом сильно помогают. Ремешки немного жестковаты в первые дни. Потом разносятся.",
+      "createdAt": "2026-01-21T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-pilates-ring": [
+    {
+      "id": "rev-forma-pilates-ring-1",
+      "productId": "prod-forma-pilates-ring",
+      "authorName": "Ирина П.",
+      "rating": 3,
+      "text": "Кольцо лёгкое, но упругое. Для работы на бёдра и спину хорошо. Ручки удобно держать.",
+      "createdAt": "2026-01-21T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-pilates-ring-2",
+      "productId": "prod-forma-pilates-ring",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Использую на пилатесе дома. Металл не скрипит, поверхность приятная. Для растяжки отлично подходит.",
+      "createdAt": "2026-02-22T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-outdoor-backpack-30": [
+    {
+      "id": "rev-kestrel-outdoor-backpack-30-1",
+      "productId": "prod-kestrel-outdoor-backpack-30",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Ходили два дня, рюкзак удобно сидит на спине, плечи не устают. Вместительный, отделения удобные. Дождь пережил нормально.",
+      "createdAt": "2026-02-22T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-outdoor-backpack-30-2",
+      "productId": "prod-kestrel-outdoor-backpack-30",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Спинка вентилируется, в жару тоже комфортно. Ремни регулируются хорошо. Небольшой минус: верхний карман мог бы быть глубже.",
+      "createdAt": "2026-03-23T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-trekking-poles": [
+    {
+      "id": "rev-kestrel-trekking-poles-1",
+      "productId": "prod-kestrel-trekking-poles",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Палки складываются быстро, фиксаторы держат. Лёгкие, на спуске разгружают колени. Рукоятки не скользят.",
+      "createdAt": "2026-03-23T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-trekking-poles-2",
+      "productId": "prod-kestrel-trekking-poles",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Пользуюсь на горных тропах. Длина регулируется без проблем. Наконечники хорошо держатся на камнях.",
+      "createdAt": "2026-04-24T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-dome-tent-2p": [
+    {
+      "id": "rev-kestrel-dome-tent-2p-1",
+      "productId": "prod-kestrel-dome-tent-2p",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Палатка на двоих, внутри просторно. Установка заняла минут десять. Ветер держит, дождь не протекал.",
+      "createdAt": "2026-04-24T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-dome-tent-2p-2",
+      "productId": "prod-kestrel-dome-tent-2p",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Для кемпинга подходит. Тент лёгкий, но в сильный ветер нужно хорошо закреплять растяжки. Москитная сетка на месте.",
+      "createdAt": "2026-05-05T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-sleeping-bag-0": [
+    {
+      "id": "rev-kestrel-sleeping-bag-0-1",
+      "productId": "prod-kestrel-sleeping-bag-0",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Спальник тёплый для прохладной ночи. Молния ходит ровно, ткань тихая. Компрессионный мешок занимает мало места.",
+      "createdAt": "2026-05-05T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-sleeping-bag-0-2",
+      "productId": "prod-kestrel-sleeping-bag-0",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "При 5 градусах было комфортно. Вес небольшой, для похода подходит. Внутри мягкий, без комков.",
+      "createdAt": "2026-06-06T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-insulated-bottle-750": [
+    {
+      "id": "rev-kestrel-insulated-bottle-750-1",
+      "productId": "prod-kestrel-insulated-bottle-750",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Термобутылка держит тепло и холод несколько часов. Крышка не протекает. Удобно брать в поход.",
+      "createdAt": "2026-06-06T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-insulated-bottle-750-2",
+      "productId": "prod-kestrel-insulated-bottle-750",
+      "authorName": "Елена Т.",
+      "rating": 3,
+      "text": "Объём 750 мл вполне достаточный. Горлышко узковатое, зато не расплёскивается. Мыть удобно.",
+      "createdAt": "2026-01-07T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-trail-cap": [
+    {
+      "id": "rev-pinecrest-trail-cap-1",
+      "productId": "prod-pinecrest-trail-cap",
+      "authorName": "Мария Л.",
+      "rating": 3,
+      "text": "Козырёк широкий, защищает лицо от солнца. Ткань вентилируется. Для походов в открытых местах удобна.",
+      "createdAt": "2026-01-07T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-trail-cap-2",
+      "productId": "prod-pinecrest-trail-cap",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Кепка не давит, сидит ровно. Сзади есть регулировка. Цвет не выгорел за лето.",
+      "createdAt": "2026-02-08T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-hiking-socks": [
+    {
+      "id": "rev-kestrel-hiking-socks-1",
+      "productId": "prod-kestrel-hiking-socks",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Шерстяная смесь не даёт ногам преть. В ботинках пятка сидит хорошо, без мозолей на длинном переходе.",
+      "createdAt": "2026-02-08T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-hiking-socks-2",
+      "productId": "prod-kestrel-hiking-socks",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Тёплые, но не жаркие. Швы плоские. Стирала несколько раз, форма сохранилась.",
+      "createdAt": "2026-03-09T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-camp-chair": [
+    {
+      "id": "rev-ridgeway-camp-chair-1",
+      "productId": "prod-ridgeway-camp-chair",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Стул складывается за минуту, помещается в багажник. Устойчивый, на мягкой земле не проваливается. Для кемпинга очень удобен.",
+      "createdAt": "2026-03-09T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-camp-chair-2",
+      "productId": "prod-ridgeway-camp-chair",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Спинка немного низковата, но сидеть комфортно. Ткань прочная. Вес небольшой для переноски.",
+      "createdAt": "2026-04-10T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-sport-bag-40": [
+    {
+      "id": "rev-northline-sport-bag-40-1",
+      "productId": "prod-northline-sport-bag-40",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Сумка вместительная: форма, обувь и бутылка влезают. Ручки крепкие, плечевой ремень регулируется. Дно не промокает.",
+      "createdAt": "2026-04-10T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-sport-bag-40-2",
+      "productId": "prod-northline-sport-bag-40",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Отделение для обуви отдельное, это удобно. Молнии ходят легко. Цвет не выцвел за полгода.",
+      "createdAt": "2026-05-11T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-water-bottle-600": [
+    {
+      "id": "rev-aura-water-bottle-600-1",
+      "productId": "prod-aura-water-bottle-600",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Бутылка лёгкая, крышка открывается одной рукой. Помещается в боковой карман рюкзака. Мыть легко.",
+      "createdAt": "2026-05-11T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-water-bottle-600-2",
+      "productId": "prod-aura-water-bottle-600",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Пью из неё на каждой тренировке. Не пахнет пластиком, вода остаётся чистой. Удобный объём.",
+      "createdAt": "2026-06-12T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-gym-towel": [
+    {
+      "id": "rev-forma-gym-towel-1",
+      "productId": "prod-forma-gym-towel",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Полотенце быстро впитывает влагу и сохнет за ночь. Компактное, в спортивную сумку помещается легко.",
+      "createdAt": "2026-06-12T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-gym-towel-2",
+      "productId": "prod-forma-gym-towel",
+      "authorName": "Ольга С.",
+      "rating": 3,
+      "text": "Тонковатое, но для зала достаточное. После стирок ворс почти не выпадает. Размер нормальный.",
+      "createdAt": "2026-01-13T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-wrist-wraps": [
+    {
+      "id": "rev-pinecrest-wrist-wraps-1",
+      "productId": "prod-pinecrest-wrist-wraps",
+      "authorName": "Елена Т.",
+      "rating": 3,
+      "text": "Бинты держат запястье при жиме. Фиксация плотная, но не перетягивает. Для тяжёлых подходов полезны.",
+      "createdAt": "2026-01-13T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-wrist-wraps-2",
+      "productId": "prod-pinecrest-wrist-wraps",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Растягиваются нормально, застёжка на липучке держит. Для новичка понятно, как наматывать.",
+      "createdAt": "2026-02-14T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-gym-gloves": [
+    {
+      "id": "rev-stride-gym-gloves-1",
+      "productId": "prod-stride-gym-gloves",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Перчатки защищают ладони от мозолей при подтягиваниях. Ткань дышит, пальцы не скользят. Размер подбирала по таблице.",
+      "createdAt": "2026-02-14T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-gym-gloves-2",
+      "productId": "prod-stride-gym-gloves",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Удобные, но на запястье могли бы быть плотнее. В целом для тренировок с железом подходят.",
+      "createdAt": "2026-03-15T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-sport-sunglasses": [
+    {
+      "id": "rev-tempo-sport-sunglasses-1",
+      "productId": "prod-tempo-sport-sunglasses",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Линзы защищают от бликов, на беговой дорожке в солнечный день комфортно. Оправа лёгкая, не давит за ушами.",
+      "createdAt": "2026-03-15T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-sport-sunglasses-2",
+      "productId": "prod-tempo-sport-sunglasses",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Надёжно держатся на голове при движении. Не запотевают на жаре. Футляр в комплекте маленький, но удобный.",
+      "createdAt": "2026-04-16T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-crossbody-pouch": [
+    {
+      "id": "rev-northline-crossbody-pouch-1",
+      "productId": "prod-northline-crossbody-pouch",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Сумочка через плечо удобна для ключей и телефона на тренировке. Не мешает при беге, ремень регулируется.",
+      "createdAt": "2026-04-16T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-crossbody-pouch-2",
+      "productId": "prod-northline-crossbody-pouch",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Для мелочей подходит идеально. Застёжка на молнии, всё не выпадает. Ткань прочная.",
+      "createdAt": "2026-05-17T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-crew-socks-3": [
+    {
+      "id": "rev-ridgeway-crew-socks-3-1",
+      "productId": "prod-ridgeway-crew-socks-3",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Носки плотные, с амортизацией пятки. В кроссовках не сбиваются. Три пары за такую цену — выгодно.",
+      "createdAt": "2026-05-17T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-crew-socks-3-2",
+      "productId": "prod-ridgeway-crew-socks-3",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Высокие, закрывают голень. Хорошо держат форму после стирок. Цвета не линяют.",
+      "createdAt": "2026-06-18T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-foam-roller": [
+    {
+      "id": "rev-forma-foam-roller-1",
+      "productId": "prod-forma-foam-roller",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Роллер плотный, хорошо работает на икры и спину. Поверхность не скользит. После тренировки мышцы расслабляются быстрее.",
+      "createdAt": "2026-06-18T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-foam-roller-2",
+      "productId": "prod-forma-foam-roller",
+      "authorName": "Анна К.",
+      "rating": 3,
+      "text": "Жестковат для первого раза, больно на бедре. Потом привыкла. Для регулярной работы подходит.",
+      "createdAt": "2026-01-19T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-massage-ball-set": [
+    {
+      "id": "rev-forma-massage-ball-set-1",
+      "productId": "prod-forma-massage-ball-set",
+      "authorName": "Ольга С.",
+      "rating": 3,
+      "text": "Мячи разного размера, удобно прорабатывать стопу и плечи. Резина не пахнет. Помещаются в маленький пакет.",
+      "createdAt": "2026-01-19T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-massage-ball-set-2",
+      "productId": "prod-forma-massage-ball-set",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Для точечного массажа отлично. Лежать на них неприятно сначала, потом становится легче. Набор полезный.",
+      "createdAt": "2026-02-20T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-massage-gun-mini": [
+    {
+      "id": "rev-aura-massage-gun-mini-1",
+      "productId": "prod-aura-massage-gun-mini",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Компактный, помещается в сумку. Режимы понятные, шум умеренный. Для икр и предплечий хватает.",
+      "createdAt": "2026-02-20T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-massage-gun-mini-2",
+      "productId": "prod-aura-massage-gun-mini",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Аккумулятор держит пару тренировок. Для глубокого массажа мощности немного мало, для восстановления подходит.",
+      "createdAt": "2026-03-21T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "tempo-compression-sleeves": [
+    {
+      "id": "rev-tempo-compression-sleeves-1",
+      "productId": "prod-tempo-compression-sleeves",
+      "authorName": "Ирина П.",
+      "rating": 4,
+      "text": "Гольфы облегают голень равномерно. После длинной пробежки ноги меньше отекают. Ткань дышит.",
+      "createdAt": "2026-03-21T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-tempo-compression-sleeves-2",
+      "productId": "prod-tempo-compression-sleeves",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Размер подбирала внимательно, сели хорошо. Не сползают в течение дня. Для бега и прогулок удобны.",
+      "createdAt": "2026-04-22T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "ridgeway-stretch-strap": [
+    {
+      "id": "rev-ridgeway-stretch-strap-1",
+      "productId": "prod-ridgeway-stretch-strap",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Лента с петлями помогает растягивать заднюю поверхность бедра. Материал прочный, не растягивается. Для домашней растяжки удобна.",
+      "createdAt": "2026-04-22T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-ridgeway-stretch-strap-2",
+      "productId": "prod-ridgeway-stretch-strap",
+      "authorName": "Ольга С.",
+      "rating": 4,
+      "text": "Длина достаточная, петли удобно держать. Для утренней растяжки пользуюсь каждый день.",
+      "createdAt": "2026-05-23T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "forma-balance-pad": [
+    {
+      "id": "rev-forma-balance-pad-1",
+      "productId": "prod-forma-balance-pad",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Подушка для баланса нестабильная, поэтому нагрузка на стопу хорошая. Поверхность не скользит на паркете. Для колена полезна.",
+      "createdAt": "2026-05-23T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-forma-balance-pad-2",
+      "productId": "prod-forma-balance-pad",
+      "authorName": "Сергей Н.",
+      "rating": 5,
+      "text": "Тренирую стабилизацию после травмы, по рекомендации врача. Подушка удобная, легко надувается вручную.",
+      "createdAt": "2026-06-24T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "pinecrest-ice-wrap": [
+    {
+      "id": "rev-pinecrest-ice-wrap-1",
+      "productId": "prod-pinecrest-ice-wrap",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Обёртка удобно фиксирует пакет со льдом на колене. Ткань мягкая. После тренировки помогает снять отёк.",
+      "createdAt": "2026-06-24T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-pinecrest-ice-wrap-2",
+      "productId": "prod-pinecrest-ice-wrap",
+      "authorName": "Ирина П.",
+      "rating": 3,
+      "text": "Удобная форма, но пакет со льдом приходится придерживать. Для простых компрессов годится.",
+      "createdAt": "2026-01-05T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "kestrel-recovery-sandals": [
+    {
+      "id": "rev-kestrel-recovery-sandals-1",
+      "productId": "prod-kestrel-recovery-sandals",
+      "authorName": "Анна К.",
+      "rating": 3,
+      "text": "Сланцы с поддержкой свода, после тренировки ногам хорошо. Подошва не скользит в душе. Для отдыха на даче удобны.",
+      "createdAt": "2026-01-05T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-kestrel-recovery-sandals-2",
+      "productId": "prod-kestrel-recovery-sandals",
+      "authorName": "Михаил Р.",
+      "rating": 5,
+      "text": "Мягкие и лёгкие. Размер беру на полразмера больше, чем обычно. Ремешок можно подтянуть.",
+      "createdAt": "2026-02-06T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "stride-sprint-shorts": [
+    {
+      "id": "rev-stride-sprint-shorts-1",
+      "productId": "prod-stride-sprint-shorts",
+      "authorName": "Дмитрий В.",
+      "rating": 5,
+      "text": "Шорты лёгкие и короткие, для спринта то что надо. Внутренний слой не сползает. Ткань быстро сохнет.",
+      "createdAt": "2026-02-06T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-stride-sprint-shorts-2",
+      "productId": "prod-stride-sprint-shorts",
+      "authorName": "Елена Т.",
+      "rating": 4,
+      "text": "Удобные для интервалов. Пояс немного тугой, но после первых стирок ослаб. В целом доволен.",
+      "createdAt": "2026-03-07T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "northline-gore-trail-pants": [
+    {
+      "id": "rev-northline-gore-trail-pants-1",
+      "productId": "prod-northline-gore-trail-pants",
+      "authorName": "Мария Л.",
+      "rating": 4,
+      "text": "Брюки ветрозащитные, на трейле ноги не мёрзнут. Колени сидят удобно, карманы на молнии надёжные.",
+      "createdAt": "2026-03-07T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-northline-gore-trail-pants-2",
+      "productId": "prod-northline-gore-trail-pants",
+      "authorName": "Алексей Ф.",
+      "rating": 5,
+      "text": "Плотные, но не сковывают движения. Вымокают только при сильном дожде. Для походов подходят.",
+      "createdAt": "2026-04-08T12:00:00.000Z",
+      "demo": true
+    }
+  ],
+  "aura-sweatband-set": [
+    {
+      "id": "rev-aura-sweatband-set-1",
+      "productId": "prod-aura-sweatband-set",
+      "authorName": "Павел Г.",
+      "rating": 5,
+      "text": "Напульсники и повязка впитывают пот, не сползают на бегу. Ткань мягкая. Удобно иметь набор для разных тренировок.",
+      "createdAt": "2026-04-08T12:00:00.000Z",
+      "demo": true
+    },
+    {
+      "id": "rev-aura-sweatband-set-2",
+      "productId": "prod-aura-sweatband-set",
+      "authorName": "Анна К.",
+      "rating": 4,
+      "text": "Цвета яркие, не линяют после стирок. Повязка не давит на голову. Для йоги и бега подходит.",
+      "createdAt": "2026-05-09T12:00:00.000Z",
+      "demo": true
+    }
+  ]
+}
