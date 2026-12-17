@@ -18,3 +18,7 @@ release/
 FORME-офлайн/
 dist-offline-tmp/
 *.zip
+
+# служебные скрипты разработчика в корне
+*.cjs
+!eslint.config.js
