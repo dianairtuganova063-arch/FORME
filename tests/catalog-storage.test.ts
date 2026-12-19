@@ -183,13 +183,13 @@ describe('поиск и фильтры', () => {
 describe('админ-сервисы', () => {
   it('товар не сохраняется без прав администратора', () => {
     const db = buildSeedDb();
-    const result = upsertProduct(db, { name: 'Тест', brandId: 'brand-forma', categoryId: 'cat-fitness', price: '1000', stock: '5', description: '', isActive: true, variantKind: 'one' }, null);
+    const result = upsertProduct(db, { name: 'Тест', brandId: 'brand-forma', categoryId: 'cat-fitness', price: '1000', stock: '5', description: '', isActive: true, variantKind: 'one', imageRef: null }, null);
     expect(result.ok).toBe(false);
   });
 
   it('валидация: цена дробная или отрицательная отклоняется', () => {
     const db = { ok: true as const, value: asAdmin(buildSeedDb()) };
-    const result = upsertProduct(db.value, { name: 'Тест', brandId: 'brand-forma', categoryId: 'cat-fitness', price: '10.5', stock: '-1', description: '', isActive: true, variantKind: 'one' }, null);
+    const result = upsertProduct(db.value, { name: 'Тест', brandId: 'brand-forma', categoryId: 'cat-fitness', price: '10.5', stock: '-1', description: '', isActive: true, variantKind: 'one', imageRef: null }, null);
     expect(result.ok).toBe(false);
     if (!result.ok && 'fields' in result.error) {
       expect(result.error.fields?.price).toBeDefined();

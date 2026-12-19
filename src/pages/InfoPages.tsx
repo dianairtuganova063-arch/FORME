@@ -1,3 +1,4 @@
+import { APP_AUTHOR, APP_UNIVERSITY } from '@/app/appInfo';
 import { ButtonLink, PageTitle } from '@/shared/ui/primitives';
 import { COURIER_DELIVERY_COST, FREE_DELIVERY_THRESHOLD } from '@/entities/order/model';
 import { formatPrice } from '@/shared/lib/money';
@@ -52,6 +53,9 @@ export function AboutPage() {
         <div className="flex flex-col gap-6 text-ink/80">
           <p>Ассортимент собран по восьми брендам с разным характером: от гоночной обуви до туристического снаряжения.</p>
           <p>Отзывы покупателей помогают выбрать размер и модель. Оставить отзыв может покупатель, который получил товар.</p>
+          <p>
+            Проект выполнен в учебных целях: студенческая работа, {APP_UNIVERSITY}, автор — {APP_AUTHOR}.
+          </p>
         </div>
       </div>
       <div className="mt-14 flex flex-wrap gap-3">

@@ -14,6 +14,7 @@ const EMPTY_DRAFT: ProductDraft = {
   description: '',
   isActive: true,
   variantKind: 'one',
+  imageRef: null,
 };
 
 export function AdminProductsPage() {
@@ -140,6 +141,7 @@ function ProductForm({
           description: initial.description,
           isActive: initial.isActive,
           variantKind: 'one',
+          imageRef: initial.images[0]?.startsWith('upload:') ? initial.images[0] : null,
         }
       : EMPTY_DRAFT,
   );

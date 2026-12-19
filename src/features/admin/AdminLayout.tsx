@@ -1,6 +1,13 @@
-import { Link, NavLink, Navigate, Outlet, useNavigate } from 'react-router';
+import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate } from 'react-router';
 import { updateDb, useStore } from '@/app/store';
-import { currentUser, logout, requireAdmin } from '@/features/auth/authService';
+import { logout, requireAdmin } from '@/features/auth/authService';
+import {
+  checkAdminSession,
+  endAdminSession,
+  readAdminSession,
+  touchAdminSession,
+} from '@/features/auth/adminSession';
+import { useEffect, useState } from 'react';
 import { Button } from '@/shared/ui/primitives';
 
 const LINKS = [
@@ -8,18 +15,57 @@ const LINKS = [
   { to: '/admin/products', label: 'Товары', end: false },
   { to: '/admin/categories', label: 'Категории', end: false },
   { to: '/admin/orders', label: 'Заказы', end: false },
+  { to: '/admin/backup', label: 'Копия', end: false },
+  { to: '/admin/settings', label: 'Настройки', end: false },
 ];
+
+const SESSION_CHECK_INTERVAL_MS = 5000;
 
 /**
  * Защита раздела на уровне интерфейса: без роли admin показывается переход к входу.
+ * Дополнительно проверяется сессия администратора с таймаутом 60 минут из sessionStorage.
  * Это не серверная защита: любой пользователь браузера может изменить локальные данные.
  */
 export function AdminLayout() {
   const { db } = useStore();
   const navigate = useNavigate();
+  const location = useLocation();
   const access = requireAdmin(db);
-  if (!access.ok) return <Navigate to="/admin/login" replace />;
-  const user = currentUser(db);
+  const adminId = access.ok ? access.value.id : null;
+  const [now, setNow] = useState(() => Date.now());
+  const sessionActive =
+    adminId !== null && checkAdminSession(readAdminSession(), adminId, now).active;
+
+  useEffect(() => {
+    if (adminId !== null && !sessionActive) {
+      endAdminSession();
+      updateDb(logout);
+    }
+  }, [adminId, sessionActive]);
+
+  useEffect(() => {
+    if (!sessionActive) return;
+    const timer = window.setInterval(() => setNow(Date.now()), SESSION_CHECK_INTERVAL_MS);
+    return () => window.clearInterval(timer);
+  }, [sessionActive]);
+
+  useEffect(() => {
+    if (adminId === null || !sessionActive) return;
+    touchAdminSession(adminId, Date.now());
+    const onActivity = () => {
+      const extended = touchAdminSession(adminId, Date.now());
+      if (!extended) setNow(Date.now());
+    };
+    window.addEventListener('pointerdown', onActivity);
+    window.addEventListener('keydown', onActivity);
+    return () => {
+      window.removeEventListener('pointerdown', onActivity);
+      window.removeEventListener('keydown', onActivity);
+    };
+  }, [adminId, sessionActive, location.pathname]);
+
+  if (!access.ok || !sessionActive) return <Navigate to="/admin/login" replace />;
+  const user = access.value;
 
   return (
     <div className="min-h-dvh bg-paper">
@@ -33,6 +79,7 @@ export function AdminLayout() {
               variant="secondary"
               className="min-h-11"
               onClick={() => {
+                endAdminSession();
                 updateDb(logout);
                 void navigate('/admin/login');
               }}
@@ -62,5 +109,3 @@ export function AdminLayout() {
     </div>
   );
 }
-
-

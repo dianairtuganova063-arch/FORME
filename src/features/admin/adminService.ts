@@ -17,6 +17,8 @@ export interface ProductDraft {
   description: string;
   isActive: boolean;
   variantKind: VariantKind;
+  /** Ссылка на фото: asset-путь или upload:<id>. null — фото категории по умолчанию. */
+  imageRef: string | null;
 }
 
 const NOW_ISO = (now: Date) => now.toISOString();
@@ -73,6 +75,7 @@ export function upsertProduct(
       description: draft.description.trim(),
       isActive: draft.isActive,
       variants: VARIANTS_BY_KIND[draft.variantKind].map((v) => ({ ...v })),
+      images: draft.imageRef ? [draft.imageRef] : existing.images,
       updatedAt: at,
     };
     return ok({ ...db, products: db.products.map((p) => (p.id === productId ? updated : p)) });
@@ -91,7 +94,7 @@ export function upsertProduct(
     price,
     description: draft.description.trim(),
     // Фото для новых товаров: общее изображение категории, пока не загружено собственное.
-    images: [`categories/${db.categories.find((c) => c.id === draft.categoryId)?.slug ?? 'footwear'}.jpg`],
+    images: [draft.imageRef ?? `categories/${db.categories.find((c) => c.id === draft.categoryId)?.slug ?? 'footwear'}.jpg`],
     attributes: {},
     variants: VARIANTS_BY_KIND[draft.variantKind].map((v) => ({ ...v })),
     stock,

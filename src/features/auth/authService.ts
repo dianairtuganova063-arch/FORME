@@ -1,9 +1,8 @@
 import type { DbState } from '@/data/db';
-import { sha256Hex } from '@/shared/lib/sha256';
 import { createId } from '@/shared/lib/ids';
 import { fail, ok, type Result } from '@/shared/result/result';
 import type { User } from '@/entities/user/model';
-import { ADMIN_PASSWORD_SHA256 } from '@/features/auth/adminCredentials';
+import { verifyAdminPassword } from '@/features/auth/adminCredential';
 
 export type AuthError =
   | { code: 'not_authenticated'; message: string }
@@ -37,7 +36,7 @@ export function loginAsCustomer(db: DbState): DbState {
 export function loginAsAdmin(db: DbState, password: string): Result<DbState, AuthError> {
   if (password.length === 0) return fail({ code: 'invalid_credentials', message: 'Введите пароль' });
   const admin = db.users.find((u) => u.role === 'admin');
-  if (!admin || sha256Hex(password) !== ADMIN_PASSWORD_SHA256) {
+  if (!admin || !verifyAdminPassword(password)) {
     return fail({ code: 'invalid_credentials', message: 'Неверный пароль администратора' });
   }
   return ok({ ...db, session: { userId: admin.id } });

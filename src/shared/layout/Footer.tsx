@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { APP_AUTHOR, APP_DISCLAIMER, APP_UNIVERSITY, APP_VERSION } from '@/app/appInfo';
 import { Logo } from './Logo';
 
 export function Footer() {
@@ -33,6 +34,10 @@ export function Footer() {
         <div className="flex flex-col gap-2 text-sm text-muted">
           <h2 className="font-medium text-ink">Важно</h2>
           <p>Оплата и доставка подтверждаются в личном кабинете.</p>
+          <p>{APP_DISCLAIMER}</p>
+          <p>Автор: {APP_AUTHOR}</p>
+          <p>{APP_UNIVERSITY}</p>
+          <p>Версия {APP_VERSION}</p>
         </div>
       </div>
     </footer>

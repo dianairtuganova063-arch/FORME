@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router';
 import { Header } from './Header';
+import { DataNotice } from './DataNotice';
 import { Footer } from './Footer';
 
 export function Layout() {
@@ -11,6 +12,7 @@ export function Layout() {
       >
         К основному содержимому
       </a>
+      <DataNotice />
       <Header />
       <main id="main" className="flex-1">
         <Outlet />

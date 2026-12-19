@@ -19,6 +19,8 @@ const AdminLoginPage = lazy(() => import('@/pages/AdminLoginPage').then((module)
 const AdminDashboardPage = lazy(() => import('@/pages/admin/AdminDashboardPage').then((module) => ({ default: module.AdminDashboardPage })));
 const AdminProductsPage = lazy(() => import('@/pages/admin/AdminProductsPage').then((module) => ({ default: module.AdminProductsPage })));
 const AdminCategoriesPage = lazy(() => import('@/pages/admin/AdminCategoriesPage').then((module) => ({ default: module.AdminCategoriesPage })));
+const AdminSettingsPage = lazy(() => import('@/pages/admin/AdminSettingsPage').then((module) => ({ default: module.AdminSettingsPage })));
+const AdminBackupPage = lazy(() => import('@/pages/admin/AdminBackupPage').then((module) => ({ default: module.AdminBackupPage })));
 const AdminOrdersPage = lazy(() => import('@/pages/admin/AdminOrdersPage').then((module) => ({ default: module.AdminOrdersPage })));
 const DeliveryPage = lazy(() => import('@/pages/InfoPages').then((m) => ({ default: m.DeliveryPage })));
 const AboutPage = lazy(() => import('@/pages/InfoPages').then((m) => ({ default: m.AboutPage })));
@@ -73,6 +75,8 @@ export function App() {
             <Route path="products" element={<AdminProductsPage />} />
             <Route path="categories" element={<AdminCategoriesPage />} />
             <Route path="orders" element={<AdminOrdersPage />} />
+            <Route path="settings" element={<AdminSettingsPage />} />
+            <Route path="backup" element={<AdminBackupPage />} />
           </Route>
         </Routes>
       </Suspense>

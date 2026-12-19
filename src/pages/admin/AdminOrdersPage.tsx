@@ -4,7 +4,8 @@ import { commitDb, useStore } from '@/app/store';
 import { changeOrderStatus } from '@/features/orders/orderService';
 import { DELIVERY_LABELS, ORDER_STATUSES, ORDER_STATUS_LABELS, type OrderStatus } from '@/entities/order/model';
 import { formatPrice } from '@/shared/lib/money';
-import { Notice, PageTitle, SelectField, TextField } from '@/shared/ui/primitives';
+import { Button, Notice, PageTitle, SelectField, TextField } from '@/shared/ui/primitives';
+import { buildOrdersCsv } from '@/features/admin/ordersCsv';
 
 export function AdminOrdersPage() {
   const { db } = useStore();
@@ -27,9 +28,24 @@ export function AdminOrdersPage() {
 
   const selected = db.orders.find((o) => o.id === (selectedId ?? orders[0]?.id ?? null)) ?? null;
 
+  const downloadCsv = () => {
+    const blob = new Blob([buildOrdersCsv(orders)], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'orders.csv';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  };
+
   return (
     <>
-      <PageTitle lead="Изменения статуса сразу видны покупателю в личном кабинете.">Заказы</PageTitle>
+      <div className="flex flex-wrap items-start justify-between gap-4">
+        <PageTitle lead="Изменения статуса сразу видны покупателю в личном кабинете.">Заказы</PageTitle>
+        <Button variant="secondary" onClick={downloadCsv}>Скачать CSV</Button>
+      </div>
       {notice ? <div className="mb-4"><Notice tone={notice.tone === 'success' ? 'success' : 'error'}>{notice.text}</Notice></div> : null}
 
       <div className="mb-6 grid gap-3 sm:grid-cols-[1fr_220px]">
