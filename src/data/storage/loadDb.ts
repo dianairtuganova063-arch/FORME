@@ -70,6 +70,7 @@ export function saveDb(state: DbState): SaveResult {
 
 type ParseOutcome = { ok: true; state: DbState; upgraded: boolean } | { ok: false; reason: string };
 
+/** Разбирает строку хранилища, при необходимости мигрирует её и проверяет по схеме. */
 function parseAndMigrate(raw: string): ParseOutcome {
   let parsed: unknown;
   try {
@@ -85,7 +86,7 @@ function parseAndMigrate(raw: string): ParseOutcome {
   }
 
   const needsUpgrade = version < DB_SCHEMA_VERSION;
-  // Если отзывов нет совсем (сохранение записано без них), возвращаем учебные отзывы из seed.
+  // Старую схему мигрируем, а в актуальной обновляем учебные отзывы из seed, не трогая отзывы покупателей.
   const upgraded = needsUpgrade ? migrate(parsed as Record<string, unknown>, version) : refreshDemoReviews(parsed);
   const result = DbStateSchema.safeParse(upgraded);
   const restored = !needsUpgrade && JSON.stringify(upgraded) !== JSON.stringify(parsed);
@@ -103,7 +104,7 @@ function readVersion(value: unknown): number | null {
 
 
 /**
- * Демо-отзывы (demo: true) всегда берутся из актуального seed: так исправления текстов доходят до
+ * Учебные отзывы (demo: true) всегда берутся из актуального seed: так исправления текстов доходят до
  * уже сохранённых браузеров. Отзывы покупателей (demo: false) не трогаются.
  */
 function refreshDemoReviews(value: unknown): unknown {
@@ -132,7 +133,7 @@ function migrate(data: Record<string, unknown>, fromVersion: number): unknown {
     next = { ...next, favorites: Array.isArray(next.favorites) ? next.favorites : [], schemaVersion: 3 };
   }
   if (fromVersion < 4) {
-    // Версия 4: новости, имитация писем, недавно просмотренные и сравнение. Старые данные не меняются.
+    // Версия 4: новости, сообщения в кабинете, недавно просмотренные и сравнение. Старые данные не меняются.
     const seed = buildSeedDb();
     next = {
       ...next,

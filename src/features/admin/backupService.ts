@@ -69,6 +69,7 @@ export function keepAutoBackup(raw: string, now: Date = new Date()): Result<stri
   return ok(key);
 }
 
+/** Оставляет последние AUTO_BACKUP_KEEP автокопий: ключи содержат метку времени и сортируются по ней. */
 function pruneBackups(): void {
   const keys = listFormeKeys().filter((k) => k.startsWith(BACKUP_KEY_PREFIX)).sort();
   for (const key of keys.slice(0, Math.max(0, keys.length - AUTO_BACKUP_KEEP))) removeRaw(key);

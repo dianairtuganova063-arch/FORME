@@ -50,7 +50,7 @@ export function changeOrderStatus(
   return ok({ ...db, orders, products, mailbox });
 }
 
-/** Оплата в учебном режиме: переводит «Ожидает оплаты» в «Оплачен» за одно действие покупателя. */
+/** Отмечает заказ оплаченным: переводит «Ожидает оплаты» (или «Новый») в «Оплачен» и кладёт письмо в кабинет. */
 export function confirmDemoPayment(db: DbState, orderId: string, now: Date = new Date()): Result<DbState, OrderStatusError> {
   const order = db.orders.find((o) => o.id === orderId);
   if (!order) return fail({ code: 'not_found', message: 'Заказ не найден' });

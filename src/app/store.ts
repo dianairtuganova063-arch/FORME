@@ -71,8 +71,8 @@ export function commitDb<E extends { code: string; message: string; fields?: Rec
   return result;
 }
 /**
- * Сброс демонстрации: seed, без пользовательских заказов, корзины и сессии.
- * Удаляются также резервные копии повреждённых данных.
+ * Возвращает исходные данные магазина: без пользовательских заказов, корзины и сессии.
+ * Резервные копии повреждённых данных тоже удаляются, чтобы не копить устаревшие файлы.
  */
 export function resetDemoData(): void {
   for (const key of listFormeKeys()) {

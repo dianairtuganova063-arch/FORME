@@ -1,5 +1,8 @@
+import { ADMIN_CREDENTIAL } from './adminCredentials.generated';
+
 /**
- * SHA-256 хеш демонстрационного пароля администратора. Сам пароль в репозитории не хранится.
- * Это учебная имитация: хеш виден в собранном JavaScript, поэтому защитой не является.
+ * Стартовые данные входа администратора. Значения создаёт команда npm run admin:init.
+ * Пароль здесь не хранится, только соль и хеш.
  */
-export const ADMIN_PASSWORD_SHA256 = '00eed45cc4cf5de4a3f781477fd4bdb244a4b3a50ebe581f21cdf26d09530f68';
+export const ADMIN_PASSWORD_SHA256 = ADMIN_CREDENTIAL.hash;
+export { ADMIN_CREDENTIAL };

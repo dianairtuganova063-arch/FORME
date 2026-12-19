@@ -31,7 +31,7 @@ export function loginAsCustomer(db: DbState): DbState {
 
 /**
  * Вход администратора по паролю. Пароль не хранится: сравнивается SHA-256 хеш.
- * Пароль передаётся демонстратору отдельно и не выводится в интерфейсе.
+ * Сам пароль передаётся владельцу отдельно и не выводится в интерфейсе.
  */
 export function loginAsAdmin(db: DbState, password: string): Result<DbState, AuthError> {
   if (password.length === 0) return fail({ code: 'invalid_credentials', message: 'Введите пароль' });
@@ -52,7 +52,7 @@ export interface RegisterInput {
   phone: string;
 }
 
-/** Регистрация локального покупателя. Пароль не запрашивается: демо-вход без секретов. */
+/** Регистрация локального покупателя. Пароль не запрашивается: аккаунт живёт только в этом браузере. */
 export function registerCustomer(
   db: DbState,
   input: RegisterInput,

@@ -50,7 +50,7 @@ export function buildOrderDraft(
   return { items, deliveryMethod, subtotal, deliveryCost, total: subtotal + deliveryCost };
 }
 
-/** Правило демонстрации: курьер бесплатен от порога, самовывоз бесплатен всегда. */
+/** Доставка курьером бесплатна от порога, самовывоз — всегда. */
 export function calculateDeliveryCost(method: DeliveryMethod, subtotal: number): number {
   if (method === 'pickup') return 0;
   return subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : COURIER_DELIVERY_COST;

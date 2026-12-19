@@ -1,6 +1,6 @@
 // Генерация фотографий FORME через RouterAI (google/gemini-nano-banana-3).
 // Единый стиль задаётся STYLE_PREFIX: одинаковый свет, фон, палитра и ракурс для всех кадров.
-// Запуск: ROUTERAI_API_KEY=... node scripts/generate-photos.mjs [products|categories|hero|all] [--force]
+// Запуск: node tools/generate-photos.mjs [products|categories|hero|all] [--force] (с заданной переменной ROUTERAI_API_KEY)
 // Уже сгенерированные файлы пропускаются, поэтому скрипт можно безопасно перезапускать.
 import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -151,7 +151,7 @@ for (const name of selected) {
       continue;
     }
     mkdirSync(dirname(out), { recursive: true });
-    const tmp = join(root, 'scripts', `.tmp-${Math.random().toString(36).slice(2)}.jpg`);
+    const tmp = join(root, 'tools', `.tmp-${Math.random().toString(36).slice(2)}.jpg`);
     try {
       const bytes = await generate(job.prompt);
       writeFileSync(tmp, bytes);

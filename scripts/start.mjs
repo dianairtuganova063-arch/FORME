@@ -1,8 +1,6 @@
-// Общая точка запуска FORME для Windows и macOS. Вызывается обёртками:
-//   Windows: «ТОЧКА ВХОДА - открыть FORME.vbs»
-//   macOS:   «ТОЧКА ВХОДА - открыть FORME.command»
-// Делает: проверку Node.js, установку зависимостей и сборку при первом запуске,
-// запуск сервера в фоне, открытие браузера. Журнал: scripts/vhod-log.txt.
+// Точка запуска FORME для Windows. Вызывается файлом «ТОЧКА ВХОДА - открыть FORME.vbs».
+// Проверяет Node.js, при первом запуске устанавливает зависимости и собирает сайт,
+// запускает сервер в фоне и открывает браузер. Журнал: scripts/vhod-log.txt.
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFileSync, existsSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';

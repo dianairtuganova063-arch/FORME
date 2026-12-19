@@ -8,6 +8,7 @@ scripts/vhod-log.txt
 scripts/server-log.txt
 scripts/*.log
 scripts/.tmp-*
+tools/.tmp-*
 .taste-skill/
 
 test-results/

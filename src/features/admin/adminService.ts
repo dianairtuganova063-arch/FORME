@@ -23,6 +23,7 @@ export interface ProductDraft {
 
 const NOW_ISO = (now: Date) => now.toISOString();
 
+/** Переводит русское название в латинский slug; уникальность обеспечивает вызывающий код. */
 function slugify(name: string): string {
   const translit: Record<string, string> = {
     а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'e', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm',

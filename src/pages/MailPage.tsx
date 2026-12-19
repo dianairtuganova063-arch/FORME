@@ -4,7 +4,7 @@ import { currentUser } from '@/features/auth/authService';
 import { mailForUser, markAllMailRead } from '@/features/mail/mailService';
 import { Button, EmptyState, Notice, PageTitle, ButtonLink } from '@/shared/ui/primitives';
 
-/** Имитация почты: письма о заказах видны только владельцу аккаунта. Реальной отправки нет. */
+/** Сообщения покупателя: уведомления о заказах видны только владельцу аккаунта. Отправки на email нет. */
 export function MailPage() {
   const { db } = useStore();
   const user = currentUser(db);
@@ -16,7 +16,7 @@ export function MailPage() {
   return (
     <div className="mx-auto max-w-page px-4 py-8 sm:px-6 sm:py-10">
       <PageTitle lead={unread ? `Непрочитанных: ${unread}` : 'Все сообщения прочитаны'}>Сообщения</PageTitle>
-      <Notice>Это имитация почты: письма о заказах сохраняются здесь вместо отправки на {user.email}.</Notice>
+      <Notice>Письма о заказах сохраняются здесь вместо отправки на {user.email}.</Notice>
       {mails.length === 0 ? (
         <div className="mt-6"><EmptyState title="Сообщений пока нет">Уведомления появятся после оформления заказа.</EmptyState></div>
       ) : (

@@ -12,7 +12,8 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build && npm run e2e",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "admin:init": "node tools/admin-init.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",

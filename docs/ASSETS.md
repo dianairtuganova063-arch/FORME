@@ -22,4 +22,4 @@
 
 ## Перегенерация
 
-`ROUTERAI_API_KEY=... node scripts/generate-photos.mjs all --force` пересоздаёт все кадры. Без `--force` готовые файлы пропускаются. Ключ в файлы не записывается.
+При заданной переменной окружения `ROUTERAI_API_KEY` команда `node tools/generate-photos.mjs all --force` пересоздаёт все кадры. Без `--force` готовые файлы пропускаются. Ключ в файлы не записывается.

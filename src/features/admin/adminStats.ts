@@ -2,7 +2,7 @@ import type { DbState } from '@/data/db';
 
 export const LOW_STOCK_THRESHOLD = 3;
 
-/** Все показатели вычисляются из текущего состояния. */
+/** Сводка для дашборда: активные товары, заказы, покупатели и позиции с низким остатком. */
 export function dashboardStats(db: DbState): {
   activeProducts: number;
   orders: number;

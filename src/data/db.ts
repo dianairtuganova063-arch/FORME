@@ -12,7 +12,7 @@ import { MailSchema } from '@/entities/mail/model';
 /** Версия схемы локального хранилища. При изменении структуры добавить миграцию. */
 export const DB_SCHEMA_VERSION = 4;
 
-/** Полное состояние демонстрационного магазина. Один документ = атомарная запись. */
+/** Полное состояние магазина в одном документе: читается и записывается целиком, без частичных обновлений. */
 export const DbStateSchema = z.object({
   schemaVersion: z.literal(DB_SCHEMA_VERSION),
   brands: z.array(BrandSchema),

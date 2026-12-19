@@ -138,6 +138,7 @@ export interface ImageStoreFactoryResult {
   persistent: boolean;
 }
 
+/** При недоступности IndexedDB переключается на хранилище в памяти: фото не переживут перезагрузку. */
 export async function createImageStore(): Promise<ImageStoreFactoryResult> {
   const candidate = new IndexedDbImageStore();
   try {

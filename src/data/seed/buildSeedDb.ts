@@ -16,7 +16,7 @@ import type { Order, OrderStatus, StatusHistoryEntry } from '@/entities/order/mo
 import type { User } from '@/entities/user/model';
 import { buildOrderDraft, createOrderFromDraft } from '@/entities/order/factory';
 
-/** Бренды магазина. */
+/** Бренды каталога: их идентификаторы хранятся в товарах и заказах. */
 export const SEED_BRANDS: readonly Brand[] = [
   { id: 'brand-northline', slug: 'northline', name: 'Northline', description: 'Бренд беговой одежды и обуви.' },
   { id: 'brand-ridgeway', slug: 'ridgeway', name: 'Ridgeway', description: 'Бренд outdoor-снаряжения.' },
@@ -156,13 +156,13 @@ function buildSeedOrders(products: readonly Product[], brands: readonly Brand[])
   });
 }
 
-/** Отзывы покупателей из seed. */
+/** Учебные отзывы из reviews.json: используются при первом запуске и при обновлении seed. */
 function buildSeedReviews(): Review[] {
   const data = rawReviews as Record<string, Review[]>;
   return Object.values(data).flat();
 }
 
-/** Новости магазина из seed. */
+/** Новости из news.json. Копируем объекты, чтобы изменения в хранилище не затрагивали исходный массив. */
 export function buildSeedNews(): NewsItem[] {
   return (rawNews as NewsItem[]).map((n) => ({ ...n }));
 }

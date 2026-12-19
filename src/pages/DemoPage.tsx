@@ -12,6 +12,7 @@ const STEPS: ReadonlyArray<{ title: string; text: string; to: string }> = [
   { title: 'Управление', text: 'Откройте вход администратора, введите пароль, найдите заказ и измените статус.', to: '/admin/login' },
 ];
 
+/** Страница помощи: шаги оформления заказа, быстрый вход покупателем и сброс данных магазина. */
 export function DemoPage() {
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [done, setDone] = useState(false);
