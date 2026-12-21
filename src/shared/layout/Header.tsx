@@ -10,9 +10,9 @@ import { formText } from '@/shared/lib/formData';
 
 const NAV = [
   { to: '/catalog', label: 'Каталог' },
-  { to: '/catalog?category=running', label: 'Бег' },
-  { to: '/catalog?category=fitness', label: 'Фитнес' },
-  { to: '/catalog?category=outdoor', label: 'Туризм' },
+  { to: '/catalog?category=cat-running', label: 'Бег' },
+  { to: '/catalog?category=cat-fitness', label: 'Фитнес' },
+  { to: '/catalog?category=cat-outdoor', label: 'Туризм' },
   { to: '/news', label: 'Новости' },
   { to: '/compare', label: 'Сравнение' },
   { to: '/demo', label: 'Помощь' },

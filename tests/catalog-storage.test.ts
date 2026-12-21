@@ -174,6 +174,14 @@ describe('поиск и фильтры', () => {
     for (let i = 1; i < asc.length; i += 1) expect(must(asc[i]).price).toBeGreaterThanOrEqual(must(asc[i - 1]).price);
   });
 
+  it('ссылки категорий в шапке ведут на существующие категории с товарами', () => {
+    const categoryLinks = ['cat-running', 'cat-fitness', 'cat-outdoor'];
+    for (const id of categoryLinks) {
+      expect(db.categories.some((c) => c.id === id)).toBe(true);
+      const filters = filtersFromParams(new URLSearchParams({ category: id }));
+      expect(filterProducts(db.products, filters, db.brands, db.categories).length).toBeGreaterThan(0);
+    }
+  });
   it('параметры адреса сохраняют фильтры', () => {
     const params = filtersToParams({ ...DEFAULT_FILTERS, query: 'бег', sort: 'price_desc', inStockOnly: true });
     expect(filtersFromParams(params)).toMatchObject({ query: 'бег', sort: 'price_desc', inStockOnly: true });
